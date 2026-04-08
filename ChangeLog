@@ -1,0 +1,111 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.32 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.31 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+	* *.el: Restore CVS keyword expansions.
+	* speedbar.texi: Update for texinfo 5.x.
+
+2012-01-10  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.30 released.
+
+2012-01-02  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* sb-w3.el (w3-speedbar-buttons): #'maphash, not #'cl-maphash, the
+	latter name is obsolete.
+
+2008-02-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.29 released.
+
+2007-12-08  Jerry James  <james@xemacs.org>
+
+	* Makefile (PRELOADS): Get the same effect as the 2002-12-17 patch
+	without changing the sources.
+
+2007-12-02  Mike Sperber  <mike@xemacs.org>
+
+	* sb-info.el: Don't install by autoload.
+
+2007-11-18  Mike Sperber  <mike@xemacs.org>
+
+	* Makefile (AUTHOR_VERSION): Updated to CEDET 1.0pre4.
+
+2005-07-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.28 released.
+
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.27 released.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+	Use STANDARD_DOCS instead of explicitly giving the targets
+	and dependencies.
+
+2003-01-03  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.26 released.
+
+2002-12-17  Jerry James  <james@xemacs.org>
+
+	* sb-rmail.el: Require speedbar at compile time to define the
+	speedbar-message macro.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-12-06  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.25 released.
+
+2002-11-28  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (REQUIRES): Add edebug.
+
+	* dframe.el (dframe-update-keymap): Get rid of keybindings to
+	nonexistent `dframe-mouse-item-info'.
+
+2002-11-25  Paul Krause  <paulkrause88@alum.mit.edu>
+
+	* dframe.el: Pass event to poup-mode-menu if accepted.
+	* dframe.el (dframe-pass-event-to-popup-mode-menu): New flag.
+	* dframe.el (dframe-xemacs-popup-kludge): Use it.
+	* speedbar.el (speedbar-center-buffer-smartly): Center other frame.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-10-14  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (MANUAL): Removed (unused).
+
+2002-08-12  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.24 released.
+
+2002-08-10  Steve Youngs  <youngs@xemacs.org>
+
+	* Sync to Upstream version 0.14beta4
+
+2002-08-08  Steve Youngs  <youngs@xemacs.org>
+
+	* package-info.in (provides): Update.
+
+	* Makefile (AUTHOR_VERSION): Update to 0.14beta4
+	(ELCS): Add missing .elc's.

@@ -1,0 +1,19 @@
+(speedbar
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Provides a separate frame with convenient references."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (bigclock.el dframe.el rpm.el sb-ant.el sb-gud.el sb-html.el sb-image.el sb-info.el sb-rmail.el sb-texinfo.el sb-w3.el speedbar.el)
+   requires (REQUIRES)
+   type regular
+))
